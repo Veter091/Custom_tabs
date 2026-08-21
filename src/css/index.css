@@ -1,0 +1,97 @@
+@font-face {
+  font-family: "Inter";
+  src: url('/src/assets/font/Inter.woff2') format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+    --color-dark: #000000;
+    --color-white: #FFFFFF;
+    --color-purple: #7949FF;
+    --color-purple-light: #E9E1FF;
+
+
+    --font-size-text: 25px;
+
+    --border: 1px solid #E9E1FF;
+    --border-radius: 30px;
+
+
+
+    --font-family: "Inter";
+    --font-weight-text: 400;
+
+    --transition: 0.5s;
+}
+
+body {
+    background-color: var(--color-white);
+    font-family: var(--font-family);
+    font-weight: var(--font-weight-text);
+    color: var(--color-dark);
+    font-size: var(--font-size-text);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tab {
+    margin-top: 20px;
+}
+
+.tab-head{
+    display: flex;
+    gap: 20px;
+}
+
+.tab-item {
+    box-sizing: border-box;
+    width: 90px;
+    height: 60px;
+    text-align: center;
+    padding: 15px;
+    transition: all 0.1s ease;
+    outline: none;
+    cursor: pointer;
+    outline: none;
+}
+
+.tab-item.active {
+    color: var(--color-purple);
+    background-color: var(--color-purple-light);
+    border: var(--border);
+    border-radius: var(--border-radius);
+}
+
+.tab-item.checked {
+    width: 130px;
+    background: url('/src/assets/img/Vector\ \(2\).svg') no-repeat center right 5px;
+    
+}
+
+.tab-item.checked.active {
+    background-color: var(--color-purple-light);
+}
+
+.tab-item.count {
+    width: 130px;
+    background: url(/src/assets/img/Frame\ 3.svg) no-repeat center right;
+}
+
+.tab-item.count.active {
+    background-color: var(--color-purple-light);
+}
+
+
+.tab-item:focus,
+.tab-item:focus-visible,
+.tab-item:active {
+    outline: none;
+    box-shadow: none;
+    border-color: transparent;
+}
